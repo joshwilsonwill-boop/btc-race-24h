@@ -1,4 +1,6 @@
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/joshwilsonwill-boop/btc-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/joshwilsonwill-boop/btc-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
 
 # Slow EMA trend rider for the 24h cbBTC race
 
